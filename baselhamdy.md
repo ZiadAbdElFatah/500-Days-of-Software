@@ -232,3 +232,16 @@ gsoc:
 -went through the tutorials and built my first agent
 
 -looked at open issues and labeled some good first issues
+
+`Day72 Nov 27, 2026`
+
+Break
+
+#### Week 11
+
+`Day73 Nov 28, 2026`
+
+CS:
+
+-Missing Semster Lecture 1
+
