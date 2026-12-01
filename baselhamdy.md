@@ -256,5 +256,7 @@ CS:
 ML:
 
 -Finished week 4 and the whole adv learning algorithm course
+
 -learned about decision tress, random forest, XGBoost
+
 -did this project where i applied decision trees,randomforest with XGBoost [https://github.com/BaselHamdy1/Heart-stopping]
