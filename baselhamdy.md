@@ -245,3 +245,16 @@ CS:
 
 -Missing Semster Lecture 1
 
+`Day74 Nov 29, 2026`
+
+CS:
+
+-Missing Semster Lecture 2
+
+`Day75 Nov 30, 2026`
+
+ML:
+
+-Finished week 4 and the whole adv learning algorithm course
+-learned about decision tress, random forest, XGBoost
+-did this project where i applied decision trees,randomforest with XGBoost [https://github.com/BaselHamdy1/Heart-stopping]
