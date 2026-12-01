@@ -381,3 +381,8 @@
 - **Open Source**
 	- Searched some orgs for the next GSoC
 
+## Day 59 (28/11)
+
+- **Open Source**
+	- Searched some orgs for the next GSoC
+
