@@ -386,3 +386,11 @@
 - **Open Source**
 	- Searched some orgs for the next GSoC
 
+## Day 60 (29/11)
+
+**NULL**
+
+## Day 61 (30/11)
+
+**NULL**
+
