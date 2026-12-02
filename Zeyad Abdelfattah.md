@@ -394,3 +394,7 @@
 
 **NULL**
 
+## Day 62 (1/12)
+
+- **Design Pattern**
+	- Started Chapter 7 - Adapter and Facade Patterns
