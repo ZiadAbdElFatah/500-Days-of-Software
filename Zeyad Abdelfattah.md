@@ -403,9 +403,17 @@
 
 - **OSTEP**
 	- Finished [Chapter 29 - Lock-based Concurrent Data Structures](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-locks-usage.pdf)
-	- [Lecture 12: Part 2 intro cvs](https://youtu.be/rFPSt83DfWI)
+	- Watched [Lecture 12: Part 2 intro cvs](https://youtu.be/rFPSt83DfWI)
 
 ## Day 64 (3/12)
 
 **NULL**
+
+## Day 65 (4/12)
+
+- **OSTEP**
+	- Finished [Chapter 30 - Condition Variables](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-cv.pdf)
+
+- **Design Pattern**
+	- Finished Chapter 7 - Adapter and Facade Patterns
 
