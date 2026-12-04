@@ -260,3 +260,23 @@ ML:
 -learned about decision tress, random forest, XGBoost
 
 -did this project where i applied decision trees,randomforest with XGBoost [https://github.com/BaselHamdy1/Heart-stopping]
+
+`Day76 Dec 1, 2026`
+
+Break
+
+`Day77 Dec 2, 2026`
+
+Break
+
+`Day78 Dec 3, 2026`
+
+ML:
+
+-Studied pipelines and their implementation in scikitlearn
+
+`Day79 Dec 4, 2026`
+
+Gsoc:
+
+-completed the mesa tutorials and found an issue and opened a pr [https://github.com/mesa/mesa/issues/4339]
