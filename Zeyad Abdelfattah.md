@@ -398,3 +398,10 @@
 
 - **Design Pattern**
 	- Started Chapter 7 - Adapter and Facade Patterns
+
+## Day 63 (2/12)
+
+- **OSTEP**
+	- Finished [Chapter 29 - Lock-based Concurrent Data Structures](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-locks-usage.pdf)
+	- [Lecture 12: Part 2 intro cvs](https://youtu.be/rFPSt83DfWI)
+
