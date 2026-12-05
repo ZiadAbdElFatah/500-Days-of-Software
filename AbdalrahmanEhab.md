@@ -37,3 +37,19 @@
 - Moved retrieveAllActiveAdHocQuery from native SQL to QueryDSL (SQLQueryFactory)
 - Added PostgreSQL and MySQL unit tests and ran Spotless
 - Opened the FINERACT-3254 pull request
+
+## Day 10 (27/11)
+- Fixed review comments, merged [FINERACT-3254](https://issues.apache.org/jira/browse/FINERACT-3254) ([PR #7062](https://github.com/apache/fineract/pull/7062))
+- Started [FINERACT-3268](https://issues.apache.org/jira/browse/FINERACT-3268) QueryDSL migration
+
+## Day 11 (02/12 - 03/12)
+- Migrated getImports to QueryDSL
+- Opened and merged Apache Fineract [PR #7147](https://github.com/apache/fineract/pull/7147)
+
+## Day 12 (04/12)
+- Implemented product pagination and sorting - [Link](https://github.com/abdalrahmanehab/spring-commerce/tree/feat/pagination)
+
+## Day 13 (05/12)
+- Added QueryDSL dynamic product filtering
+- Merged the [pagination PR](https://github.com/abdalrahmanehab/spring-commerce/pull/10) into main
+- Reviewed JPA notes and N+1
