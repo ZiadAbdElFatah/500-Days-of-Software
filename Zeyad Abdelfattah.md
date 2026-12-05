@@ -417,3 +417,8 @@
 - **Design Pattern**
 	- Finished Chapter 7 - Adapter and Facade Patterns
 
+## Day 66 (5/12)
+
+- **OSTEP**
+	- Watched [Lecture 13: Part 1 fork/join, producer/consumer](https://youtu.be/apCAakrDMJE), [part 2](https://youtu.be/lQTNTmRVjZ0)
+
