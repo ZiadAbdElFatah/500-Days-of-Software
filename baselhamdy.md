@@ -280,3 +280,21 @@ ML:
 Gsoc:
 
 -completed the mesa tutorials and found an issue and opened a pr [https://github.com/mesa/mesa/issues/4339]
+
+#### Week 12
+
+`Day80 Dec 5, 2026`
+
+GSoc:
+
+-worked on issue #4339 for mesa and opened a pr 
+
+`Day81 Dec 6, 2026`
+
+GSoc:
+
+-made some modifications and got merged (my first merge)
+
+ML:
+
+-started course 3 of ml specialization and finished week 1 "unsupervised learning"
