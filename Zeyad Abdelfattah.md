@@ -422,3 +422,7 @@
 - **OSTEP**
 	- Watched [Lecture 13: Part 1 fork/join, producer/consumer](https://youtu.be/apCAakrDMJE), [part 2](https://youtu.be/lQTNTmRVjZ0)
 
+## Day 67 (6/12)
+
+**NULL**
+
