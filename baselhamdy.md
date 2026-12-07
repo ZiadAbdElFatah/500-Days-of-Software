@@ -298,3 +298,9 @@ GSoc:
 ML:
 
 -started course 3 of ml specialization and finished week 1 "unsupervised learning"
+
+`Day82 Dec 7, 2026`
+
+CS:
+
+-Watched missing semster [lec3][https://www.youtube.com/watch?v=QnM1nVzrkx8&list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L&index=3]
