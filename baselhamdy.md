@@ -303,4 +303,4 @@ ML:
 
 CS:
 
--Watched missing semster [lec3][https://www.youtube.com/watch?v=QnM1nVzrkx8&list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L&index=3]
+-Watched missing semster [lec3](https://www.youtube.com/watch?v=QnM1nVzrkx8&list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L&index=3)
