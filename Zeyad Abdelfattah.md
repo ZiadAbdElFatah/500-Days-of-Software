@@ -438,3 +438,8 @@
 ## Day 69 (8/12)
 
 **NULL**
+
+## Day 70 (9/12)
+
+- **Open Source**
+	- Finished setting up the environment for [Apache Beam](https://beam.apache.org/)
