@@ -414,9 +414,6 @@
 - **OSTEP**
 	- Finished [Chapter 30 - Condition Variables](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-cv.pdf)
 
-- **Design Pattern**
-	- Finished Chapter 7 - Adapter and Facade Patterns
-
 ## Day 66 (5/12)
 
 - **OSTEP**
@@ -425,4 +422,16 @@
 ## Day 67 (6/12)
 
 **NULL**
+
+## Day 68 (7/12)
+
+- **OSTEP**
+	- Finished [Chapter 31 - Semaphores](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-sema.pdf)
+	- Watched [Lecture 14: Part 1 intro to semaphores](https://youtu.be/fFuVAaOv4rM), [part 2 more semaphores](https://youtu.be/L-mL6lKvPaM)
+
+- **Design Pattern**
+	- Finished Chapter 7 - Adapter and Facade Patterns
+
+- **Open Source**
+	- Read about [Apache Beam](https://beam.apache.org/)
 
