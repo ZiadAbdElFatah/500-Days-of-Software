@@ -443,3 +443,16 @@
 
 - **Open Source**
 	- Finished setting up the environment for [Apache Beam](https://beam.apache.org/)
+
+## Day 71 (10/12)
+
+**NULL**
+
+## Day 72 (11/12)
+
+**NULL**
+
+## Day 73 (12/12)
+
+**NULL**
+
