@@ -456,3 +456,8 @@
 
 **NULL**
 
+## Day 74 (13/12)
+
+- **Open Source**
+	- Built [Apache Beam](https://beam.apache.org/) successfully on IntelliJ.
+
