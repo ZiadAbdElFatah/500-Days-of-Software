@@ -461,3 +461,8 @@
 - **Open Source**
 	- Built [Apache Beam](https://beam.apache.org/) successfully on IntelliJ.
 
+## Day 75 (14/12)
+
+- **Open Source**
+	- Investigated [this issue](https://github.com/apache/beam/issues/20507) in [Apache Beam](https://beam.apache.org/).
+
