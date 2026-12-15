@@ -466,3 +466,8 @@
 - **Open Source**
 	- Investigated [this issue](https://github.com/apache/beam/issues/20507) in [Apache Beam](https://beam.apache.org/).
 
+## Day 76 (15/12)
+
+- **Open Source**
+	- Open my [first PR](https://github.com/apache/beam/pull/42252) in [Apache Beam](https://beam.apache.org/).
+
