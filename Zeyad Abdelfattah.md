@@ -469,5 +469,14 @@
 ## Day 76 (15/12)
 
 - **Open Source**
-	- Open my [first PR](https://github.com/apache/beam/pull/42252) in [Apache Beam](https://beam.apache.org/).
+	- Opened my [first PR](https://github.com/apache/beam/pull/42252) in [Apache Beam](https://beam.apache.org/).
 
+## Day 77 (16/12)
+
+- **OSTEP**
+	- Finished [Chapter 32 - Semaphores](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/threads-bugs.pdf) and [Chapter 34 - Summary Dialogue on Concurrency](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-dialogue.pdf)
+
+- **Open Source**
+	- Learned a lot about [Apache Beam](https://beam.apache.org/).
+ 	- Opened these PRs: [1](https://github.com/apache/beam/pull/42289), [2](https://github.com/apache/beam/pull/42293)
+ 
