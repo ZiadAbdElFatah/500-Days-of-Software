@@ -304,3 +304,58 @@ ML:
 CS:
 
 -Watched missing semster [lec3](https://www.youtube.com/watch?v=QnM1nVzrkx8&list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L&index=3)
+
+`Day83 Dec 8, 2026`
+
+Gsoc:
+
+-looked for a small feature to add to mesa and picked the csv export one
+
+`Day84 Dec 9, 2026`
+
+Break
+
+`Day85 Dec 10, 2026`
+
+Break
+
+`Day86 Dec 11, 2026`
+
+Gsoc:
+
+-opened an issue about csv output from the data recorders [https://github.com/mesa/mesa/issues/4530]
+
+#### Week 13
+
+`Day87 Dec 12, 2026`
+
+Break
+
+`Day88 Dec 13, 2026`
+
+ML:
+
+-did the kmeans videos and the sklearn page for week 8
+
+`Day89 Dec 14, 2026`
+
+Break
+
+`Day90 Dec 15, 2026`
+
+Gsoc:
+
+-found a bug in the boltzmann streamlit example where cells with 2 or 3 agents come out white, and asked to take it [https://github.com/mesa/mesa/issues/4675]
+
+`Day91 Dec 16, 2026`
+
+Gsoc:
+
+-changed the color scale in st_app.py so cells from 0 to 4 agents all show, and opened a pr [https://github.com/mesa/mesa/pull/4739]
+
+`Day92 Dec 17, 2026`
+
+Gsoc:
+
+-added the before and after screenshots when the maintainer asked for them
+-got merged (my second merge)
