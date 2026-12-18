@@ -53,3 +53,33 @@
 - Added QueryDSL dynamic product filtering
 - Merged the [pagination PR](https://github.com/abdalrahmanehab/spring-commerce/pull/10) into main
 - Reviewed JPA notes and N+1
+
+## Day 14 (08/12)
+
+- Moved the query to QueryDSL in [FINERACT-3244](https://issues.apache.org/jira/browse/FINERACT-3244)
+- Wrote PostgreSQL and MySQL tests
+
+## Day 15 (09/12)
+
+- Merged [PR #7267](https://github.com/apache/fineract/pull/7267) - my third merged PR
+
+## Day 16 (10/12)
+
+- Added Swagger endpoints to spring-commerce
+- Rewrote the README and cleaned Postman
+
+## Day 17 (14/12)
+
+- watched [Mockito and Junit Lec](https://youtu.be/zK1O8pIx_oM?si=I23kM8Lftpi9nPce)
+- Fixed the merge conflict and rebased on develop
+
+## Day 18 (16/12)
+
+- Solved [Course Schedule](https://leetcode.com/problems/course-schedule/) and review Graph theory DFS basics
+- Wrote OrderServiceImplTest
+
+## Day 19 (17/12)
+
+- Merged [PR #7332](https://github.com/apache/fineract/pull/7332) - my fourth merged PR
+- Solved [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
+- Wrote CartServiceImplTest
