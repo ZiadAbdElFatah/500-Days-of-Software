@@ -480,3 +480,8 @@
 	- Learned a lot about [Apache Beam](https://beam.apache.org/).
  	- Opened these PRs: [1](https://github.com/apache/beam/pull/42289), [2](https://github.com/apache/beam/pull/42293)
  
+## Day 78 (17/12)
+
+- **OSTEP**
+	- Watched [Lecture 15: Part 1](https://www.youtube.com/watch?v=vQObbYgTSU8), [part 2](https://www.youtube.com/watch?v=TFLaF_tv4NM)
+
