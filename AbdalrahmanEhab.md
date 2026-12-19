@@ -75,7 +75,7 @@
 
 ## Day 18 (16/12)
 
-- Solved [Course Schedule](https://leetcode.com/problems/course-schedule/) and review Graph theory DFS basics
+- Solved [Course Schedule](https://leetcode.com/problems/course-schedule/) and reviewed Graph theory DFS basics
 - Wrote OrderServiceImplTest
 
 ## Day 19 (17/12)
@@ -83,3 +83,7 @@
 - Merged [PR #7332](https://github.com/apache/fineract/pull/7332) - my fourth merged PR
 - Solved [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 - Wrote CartServiceImplTest
+
+## Day 20 (18/12)
+
+- Worked on [PR #12](https://github.com/abdalrahmanehab/spring-commerce/pull/12) - finished the unit tests for services 
