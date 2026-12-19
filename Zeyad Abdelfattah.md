@@ -485,3 +485,12 @@
 - **OSTEP**
 	- Watched [Lecture 15: Part 1](https://www.youtube.com/watch?v=vQObbYgTSU8), [part 2](https://www.youtube.com/watch?v=TFLaF_tv4NM)
 
+## Day 79 (18/12)
+
+- **OSTEP**
+	- Watched [Discussion](https://youtu.be/3gM_2asIeeo)
+	- Started [Parallel zip project](https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Projects/p3a.html)
+
+- **Design Pattern**
+	- Finished Chapter 8 - The Template Method Pattern
+
